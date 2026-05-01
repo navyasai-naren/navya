@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AeroSmart</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+<!-- Header -->
+<div class="header">
+
+    <div class="left">
+    <span class="plane">✈</span>
+    <span class="logo-text">AeroSmart</span>
+    <span class="divider">|</span>
+
+    <a href="tracking.html">Flight Tracking</a>
+    <a href="delays.html">Airport Delays</a>
+    <a href="weather.html">Weather Impact</a>
+</div>
+
+    <div class="right">
+	<a class="help" href="ask.html">Help</a>
+        <a class="signin" href="signin.html">Sign In</a>
+        <button class="join" onclick="openJoinSite()">Join for free</button>
+    </div>
+
+</div>
+
+<!-- Hero Section -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Live Aviation Insights</h1>
+        <p>Stay informed with real-time aviation statistics</p>
+
+        <div class="search">
+    <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="flightInput" placeholder="Search for flight">
+    </div>
+    <button id="searchBtn" type="button">Search</button>
+</div>
+</div>
+<div class="photo-credit">
+    📷 Photo by Talon6
+</div>
+</div>
+<div id="resultBox"></div>
+
+<div class="map-section">
+
+    <div class="map-card">
+        <img src="map.jpg" alt="flight map">
+
+        <div class="map-overlay">
+            <h2>Connect our global flight map to your digital platforms.</h2>
+            <button id="trackBtn">Track Now →</button>
+        </div>
+    </div>
+
+</div>
+<div class="features-section">
+
+    <div class="feature-grid">
+
+        <!-- LEFT BIG CARD -->
+        <div class="feature-card big">
+            <h2>Innovative products powered by best-in-class data.</h2>
+            <p>Elevate your business with AI-assisted technology.</p>
+            <a href="#">Learn more →</a>
+
+            <img src="plane.jpg" alt="plane">
+        </div>
+
+        <!-- RIGHT TOP -->
+        <div class="feature-card top">
+            <h3>Delivering data to developers on demand.</h3>
+            <a href="#">Integrate API →</a>
+        </div>
+
+        <!-- RIGHT BOTTOM -->
+        <div class="feature-card bottom">
+            <h3>Unlock real-time global flight tracking data.</h3>
+            <a href="#">Discover more →</a>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="gallery-section">
+
+    <h2>Watch the world take flight.</h2>
+    <p>Explore dynamic photos of aircraft taken and shared by the community.</p>
+
+    <div class="gallery-grid">
+        <img src="img1.jpg">
+        <img src="img2.jpg">
+        <img src="img3.jpg">
+        <img src="img4.jpg">
+        <img src="img5.jpg">
+    </div>
+
+</div>
+
+<div class="app-section">
+
+    <div class="app-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="app-left">
+            <h2>Worldwide tracking, in your hands.</h2>
+            <p>Download the AeroSmart app to stay updated with real-time flights.</p>
+
+           <div class="qr-box">
+                <img src="qr.png">
+                <p>Scan to open AeroSmart</p>
+            </div>
+        </div>
+
+        <!-- RIGHT IMAGES -->
+        <div class="app-right">
+            <img src="img.png" class="phone-img">
+        </div>
+
+    </div>
+
+</div>
+<div class="footer">
+  <div class="footer-container">
+
+    <!-- TOP LOGO -->
+    <div class="footer-logo">
+      <h2>✈ AeroSmart</h2>
+    </div>
+
+    <!-- GRID -->
+    <div class="footer-grid">
+
+      <div class="footer-column">
+        <h4>ABOUT</h4>
+        <p>About AeroSmart</p>
+        <p>Newsroom</p>
+        <p>Careers</p>
+        <p>Blog</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>COMMUNITY</h4>
+        <p>Discussions</p>
+        <p>Photos</p>
+        <p>Statistics</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>PRODUCTS</h4>
+        <p>AeroAPI</p>
+        <p>Flight Data</p>
+        <p>Reports</p>
+        <p>Maps</p>
+      </div>
+
+      <div class="footer-column footer-right">
+        <h4>CUSTOMER SERVICE</h4>
+        <p>FAQs</p>
+        <p>Contact Us</p>
+
+        <button class="app-btn">📱 Get our mobile apps</button>
+
+        <div class="social-icons">
+          <span>f</span>
+          <span>📷</span>
+          <span>in</span>
+          <span>X</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+      © 2026 AeroSmart | Privacy | Terms | Cookies
+    </div>
+
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

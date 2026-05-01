@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flight Result</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background:#0b1f4d; display:flex; justify-content:center; align-items:center; height:100vh;">
+
+    <div id="resultCard"></div>
+
+    <script>
+        const data = JSON.parse(localStorage.getItem("flightData"));
+
+        const box = document.getElementById("resultCard");
+
+        if (data) {
+            box.innerHTML = `
+                <div style="
+                    background:white;
+                    color:black;
+                    padding:25px;
+                    border-radius:12px;
+                    width:320px;
+                    text-align:center;
+                    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+                ">
+                    <h2>${data.code}</h2>
+                    <p>${data.from} → ${data.to}</p>
+                    <p>Status: ${data.status}</p>
+                    <p>Departure: ${data.time}</p>
+                </div>
+            `;
+        } else {
+            box.innerHTML = "<p style='color:white;'>No data found</p>";
+        }
+    </script>
+
+</body>
+</html>
